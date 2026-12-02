@@ -1,3 +1,7 @@
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/guanbei504-creator/nonogram-solver/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/guanbei504-creator/nonogram-solver/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+
 # Nonogram solver
 
 A from-scratch nonogram solver for the make.fun competition
@@ -28,8 +32,3 @@ Freshly drawn sets of the same generator score 500,000–600,000
 (5–6 of 10); the 60–70 tier resists exact search (the kit's own reference
 search fails it at 2,000,000 work too) and is the next improvement target,
 e.g. a deterministic local-search phase.
-
-## Note before submitting
-
-`.makefun/owner.json` currently holds a `PLACEHOLDER` wallet; replace it
-with the real payout wallet before submitting.
